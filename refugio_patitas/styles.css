@@ -1,0 +1,343 @@
+/* Estilos generales y reseteo básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #be84ab8e;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Barra de navegación superior */
+header {
+    background-color: #2c3e50;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-bottom: 2px solid #1e2b38;
+}
+
+.menu {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    overflow: hidden;
+}
+
+.menu a {
+    color: #ecf0f1;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+    display: inline-block;
+}
+
+.menu a:hover {
+    background-color: #34495e;
+    color: #20a0d3;
+}
+
+.sesion-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ecf0f1;
+}
+
+/* Pantalla principal: bloques y fichas de mascotas en cajas separadas */
+.contenedor-principal {
+    max-width: 960px;
+    margin: 30px auto;
+    padding: 0 20px;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.caja-seccion,
+.bloque-inicio {
+    background-color: #ffffff;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 22px 26px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.grilla-mascotas,
+.lista-mascotas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+    margin-top: 15px;
+}
+
+.tarjeta-mascota,
+.card-mascota,
+.mascota-card,
+.contenedor-principal article {
+    background-color: #ffffff;
+    border: 1.5px solid #94a3b8;
+    border-left: 5px solid #74a5b4;
+    border-radius: 10px;
+    padding: 18px 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tarjeta-mascota:hover,
+.card-mascota:hover,
+.mascota-card:hover,
+.contenedor-principal article:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Otros contenedores principales */
+.contenedor-admin,
+.contenedor-panel {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1.5px solid #cbd5e1;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.contenedor-principal h1,
+.contenedor-admin h2,
+.contenedor-panel h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.contenedor-principal h2 {
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+/* Tarjeta destacada en Donaciones */
+.tarjeta-donacion {
+    background-color: #f8fafc !important;
+    border: 1.5px solid #cbd5e1 !important;
+    border-left: 5px solid #27ae60 !important;
+}
+
+/* Formularios de Login y Registro */
+.contenedor-form,
+main {
+    max-width: 440px;
+    margin: 45px auto;
+    background-color: #74a5b4;
+    padding: 32px;
+    border-radius: 12px;
+    border: 2px solid #4f7d8b;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.contenedor-form h2,
+main h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 6px;
+}
+
+main > p:first-of-type,
+.subtitulo {
+    text-align: center;
+    color: #f5f5f5;
+    font-size: 0.95rem;
+    margin-bottom: 22px;
+}
+
+/* Cajas de cada campo */
+.campo-grupo,
+form > div {
+    margin-bottom: 16px;
+    padding: 10px 12px;
+    background-color: rgba(255, 255, 255, 0.22);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 8px;
+}
+
+.campo-grupo label,
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 0.92rem;
+}
+
+.campo-grupo input,
+.campo-grupo select,
+form input,
+form select,
+input[type="text"] {
+    width: 100%;
+    padding: 10px 12px;
+    background-color: #ffffff;
+    color: #1e293b;
+    border: 1.5px solid #94a3b8;
+    border-radius: 6px;
+    font-size: 0.98rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.campo-grupo input:focus,
+.campo-grupo select:focus,
+form input:focus,
+form select:focus,
+input[type="text"]:focus {
+    outline: none;
+    border-color: #2c3e50;
+    box-shadow: 0 0 0 3px rgba(44, 62, 80, 0.18);
+}
+
+/* Botones */
+.btn-submit,
+form button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    background-color: #73b395;
+    color: #ffffff;
+    border: 1.5px solid #4e8c70;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-submit:hover,
+form button[type="submit"]:hover {
+    background-color: #219150;
+    border-color: #196f3d;
+}
+
+.enlace-secundario,
+main > p:last-child {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 0.92rem;
+    color: #1e293b;
+}
+
+.enlace-secundario a,
+main > p:last-child a {
+    color: #ffffff;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.enlace-secundario a:hover,
+main > p:last-child a:hover {
+    color: #e2e8f0;
+}
+
+/* Alertas de éxito y error */
+.alerta,
+[role="alert"] {
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    font-size: 0.92rem;
+    text-align: center;
+}
+
+.alerta.error,
+[role="alert"] {
+    background-color: #fdecea;
+    color: #c0392b;
+    border: 1.5px solid #e57373;
+}
+
+.alerta.exito {
+    background-color: #eafaf1;
+    color: #1e8449;
+    border: 1.5px solid #58d68d;
+}
+
+/* Tablas del panel de administración */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #2c3e50;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Responsive para celulares */
+@media (max-width: 768px) {
+    .menu a {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .sesion-info {
+        float: none !important;
+        margin-top: 10px;
+        flex-wrap: wrap;
+    }
+}
+
+.logo-img {
+    height: 36px;
+    width: auto;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.banner-img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1.5px solid #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.foto-seccion {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    border-radius: 8px;
+    border: 1.5px solid #cbd5e1;
+    display: block;
+    margin: 18px 0;
+}
+
+.lista-contacto {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+#mapa-gps {
+    width: 100%;
+    height: 400px;
+    border-radius: 8px;
+    border: 1.5px solid #cbd5e1;
+    margin-top: 15px;
+}
